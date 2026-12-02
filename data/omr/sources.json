@@ -1,0 +1,182 @@
+[
+  {
+    "score_id": "furusato-bars",
+    "title": "Furusato (trích ô nhịp 3, 9, 15)",
+    "kind": "real-excerpt",
+    "origin": "data/scores/furusato.musicxml",
+    "license": "Public Domain (tác phẩm) + MIT (tệp nguồn)",
+    "measures": 3,
+    "beats": 3,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-01",
+    "title": "Bài tập 01 (4/4, 5 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 5,
+    "beats": 4,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-02",
+    "title": "Bài tập 02 (4/4, 4 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 4,
+    "beats": 4,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-03",
+    "title": "Bài tập 03 (3/4, 4 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 4,
+    "beats": 3,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-04",
+    "title": "Bài tập 04 (2/4, 8 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 8,
+    "beats": 2,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-05",
+    "title": "Bài tập 05 (4/4, 8 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 8,
+    "beats": 4,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-06",
+    "title": "Bài tập 06 (3/4, 4 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 4,
+    "beats": 3,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-07",
+    "title": "Bài tập 07 (4/4, 5 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 5,
+    "beats": 4,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-08",
+    "title": "Bài tập 08 (4/4, 6 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 6,
+    "beats": 4,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-09",
+    "title": "Bài tập 09 (3/4, 4 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 4,
+    "beats": 3,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-10",
+    "title": "Bài tập 10 (2/4, 8 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 8,
+    "beats": 2,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-11",
+    "title": "Bài tập 11 (4/4, 5 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 5,
+    "beats": 4,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-12",
+    "title": "Bài tập 12 (3/4, 6 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 6,
+    "beats": 3,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-13",
+    "title": "Bài tập 13 (4/4, 6 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 6,
+    "beats": 4,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-14",
+    "title": "Bài tập 14 (4/4, 6 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 6,
+    "beats": 4,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-15",
+    "title": "Bài tập 15 (3/4, 6 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 6,
+    "beats": 3,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-16",
+    "title": "Bài tập 16 (2/4, 4 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 4,
+    "beats": 2,
+    "beat_type": 4
+  },
+  {
+    "score_id": "ex-17",
+    "title": "Bài tập 17 (4/4, 6 ô nhịp, sinh bằng script seed 20260412)",
+    "kind": "generated",
+    "origin": "vision/sources.py seed=20260412",
+    "license": "CC0 1.0",
+    "measures": 6,
+    "beats": 4,
+    "beat_type": 4
+  }
+]

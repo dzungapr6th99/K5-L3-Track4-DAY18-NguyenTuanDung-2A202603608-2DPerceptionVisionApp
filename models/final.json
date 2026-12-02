@@ -1,0 +1,9 @@
+{
+  "weights": "models/final.pt",
+  "base": "yolo11n.pt (pretrained, Ultralytics)",
+  "classes": ["filled_head", "hollow_head", "whole_head"],
+  "imgsz": 960,
+  "conf": 0.25,
+  "match_tol_ss": 0.8,
+  "note": "Khoá trước khi chạy test. Val bão hoà (F1=1.0 ở mọi lưới conf/tol) nên dùng giá trị mặc định."
+}

@@ -1,0 +1,75 @@
+{
+  "nghieng_2.5deg": {
+    "tp": 138,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "measure_accuracy_on_matched": 1.0,
+    "error_kinds": {},
+    "pages": 12,
+    "gt_notes": 138
+  },
+  "nho_0.5x": {
+    "tp": 126,
+    "fp": 0,
+    "fn": 12,
+    "precision": 1.0,
+    "recall": 0.9130434782608695,
+    "f1": 0.9545454545454546,
+    "measure_accuracy_on_matched": 1.0,
+    "error_kinds": {
+      "missed": 12,
+      "pipeline_error": 1
+    },
+    "pages": 12,
+    "gt_notes": 138
+  },
+  "mo_blur2": {
+    "tp": 53,
+    "fp": 6,
+    "fn": 85,
+    "precision": 0.8983050847457628,
+    "recall": 0.38405797101449274,
+    "f1": 0.5380710659898477,
+    "measure_accuracy_on_matched": 0.9152542372881356,
+    "error_kinds": {
+      "pipeline_error": 7,
+      "missed": 79,
+      "pitch": 6
+    },
+    "pages": 12,
+    "gt_notes": 138
+  },
+  "jpeg_q15_nhieu": {
+    "tp": 127,
+    "fp": 2,
+    "fn": 11,
+    "precision": 0.9844961240310077,
+    "recall": 0.9202898550724637,
+    "f1": 0.951310861423221,
+    "measure_accuracy_on_matched": 1.0,
+    "error_kinds": {
+      "extra": 2,
+      "missed": 11
+    },
+    "pages": 12,
+    "gt_notes": 138
+  },
+  "tat_ca_cung_luc": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 138,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "measure_accuracy_on_matched": 0.0,
+    "error_kinds": {
+      "pipeline_error": 12,
+      "missed": 138
+    },
+    "pages": 12,
+    "gt_notes": 138
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "train": {
+    "sources": 11,
+    "crops": 312,
+    "clean_crops": 78,
+    "boxes": {
+      "filled_head": 1392,
+      "hollow_head": 456,
+      "whole_head": 36
+    },
+    "boxes_total": 1884
+  },
+  "val": {
+    "sources": 3,
+    "crops": 44,
+    "clean_crops": 22,
+    "boxes": {
+      "hollow_head": 78,
+      "whole_head": 12,
+      "filled_head": 132
+    },
+    "boxes_total": 222
+  },
+  "test": {
+    "sources": 4,
+    "crops": 52,
+    "clean_crops": 26,
+    "boxes": {
+      "filled_head": 186,
+      "hollow_head": 78,
+      "whole_head": 12
+    },
+    "boxes_total": 276
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "c-position-demo",
+    "title": "Bài tập thế tay Đô và Sol (mẫu gốc, 8 ô nhịp, có số ngón + hợp âm + thế tay)",
+    "file": "samples/c-position-demo.musicxml",
+    "annotations": "samples/c-position-demo.annotations.json"
+  },
+  {
+    "id": "ode-to-joy",
+    "title": "Ode to Joy (Easy variation) — MuseTrainer, chưa có chú thích ngón/hợp âm",
+    "file": "samples/musetrainer/Ode_to_Joy_Easy_variation.mxl",
+    "fetchHint": "Chưa tải bài MuseTrainer. Chạy: python scripts/fetch_musetrainer_sample.py rồi mở lại."
+  }
+]

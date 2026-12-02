@@ -1,0 +1,32 @@
+{
+  "config": {
+    "data": "D:\\AI-20k\\K5-L3-Track4-DAY18-NguyenTuanDung-2A202603608-2DPerceptionVisionApp\\data\\omr\\dataset\\data.yaml",
+    "epochs": 40,
+    "imgsz": 960,
+    "batch": 2,
+    "seed": 0,
+    "deterministic": true,
+    "device": 0,
+    "project": "D:\\AI-20k\\K5-L3-Track4-DAY18-NguyenTuanDung-2A202603608-2DPerceptionVisionApp\\runs",
+    "name": "final",
+    "exist_ok": true,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "mosaic": 0.0,
+    "degrees": 0.0,
+    "hsv_h": 0.0,
+    "hsv_s": 0.0,
+    "scale": 0.15,
+    "translate": 0.05,
+    "patience": 30,
+    "workers": 2,
+    "plots": true,
+    "cache": false
+  },
+  "pretrained": "yolo11n.pt",
+  "ultralytics": "8.4.225",
+  "torch": "2.7.1+cu118",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "python": "3.10.0"
+}

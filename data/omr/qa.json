@@ -1,0 +1,20 @@
+{
+  "train": {
+    "crops": 312,
+    "boxes": 1884,
+    "failed_checks": 0,
+    "examples": []
+  },
+  "val": {
+    "crops": 44,
+    "boxes": 222,
+    "failed_checks": 0,
+    "examples": []
+  },
+  "test": {
+    "crops": 52,
+    "boxes": 276,
+    "failed_checks": 0,
+    "examples": []
+  }
+}

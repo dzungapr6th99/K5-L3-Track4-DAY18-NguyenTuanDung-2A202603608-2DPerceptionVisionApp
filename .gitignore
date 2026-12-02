@@ -6,3 +6,13 @@ runs/
 .env
 dataset/labels/*.cache
 /yolo26n.pt
+
+# bài mẫu tải về từ MuseTrainer, quyền chưa xác minh
+app/samples/musetrainer/
+
+# trọng số YOLO pretrained tự tải khi train
+/yolo11n.pt
+
+# cache của dataset và log chạy cục bộ
+/data/omr/dataset/labels/*.cache
+/logs/

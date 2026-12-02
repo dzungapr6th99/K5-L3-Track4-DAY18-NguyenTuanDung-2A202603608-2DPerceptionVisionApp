@@ -1,0 +1,8 @@
+{
+  "source": "Chú thích gốc của dự án cho c-position-demo.musicxml (CC0)",
+  "handPositions": [
+    { "hand": "right", "measure": 1, "beat": 1, "thumb": "C4", "label": "Thế tay Đô (C4–G4)" },
+    { "hand": "right", "measure": 5, "beat": 1, "thumb": "G4", "label": "Thế tay Sol (G4–D5)" }
+  ],
+  "chords": []
+}

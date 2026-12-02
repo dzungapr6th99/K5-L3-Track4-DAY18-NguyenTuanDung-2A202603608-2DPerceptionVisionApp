@@ -1,0 +1,501 @@
+{
+  "schemaVersion": "1.0.0",
+  "purpose": "Bổ sung ảnh bản nhạc thật bằng OMR (Audiveris) tách riêng khỏi data/omr/ đang train",
+  "owner": "Antigravity / Gemini",
+  "updatedAt": "2026-12-02",
+  "tool": {
+    "name": "Audiveris",
+    "version": "5.11.0",
+    "releaseUrl": "https://github.com/Audiveris/audiveris/releases/tag/5.11.0",
+    "invocation": "Audiveris.exe -batch -transcribe -save -export"
+  },
+  "yoloClassMapping": {
+    "0": {
+      "name": "filled_head",
+      "audiveris_shape": "NOTEHEAD_BLACK"
+    },
+    "1": {
+      "name": "hollow_head",
+      "audiveris_shape": "NOTEHEAD_VOID"
+    },
+    "2": {
+      "name": "whole_head",
+      "audiveris_shape": "NOTEHEAD_WHOLE"
+    }
+  },
+  "splitCrossCheck": {
+    "referenceFile": "data/omr/split.json",
+    "existingTrainCount": 11,
+    "existingValCount": 3,
+    "existingTestCount": 4,
+    "existingTestScoreIds": [
+      "ex-01",
+      "ex-06",
+      "ex-17",
+      "furusato-bars"
+    ],
+    "collisionsFound": [],
+    "note": "Toàn bộ 7 score_id bên ngoài (tiền tố ext-) đều không trùng với train/val/test trong data/omr/split.json. Không chỉnh sửa data/omr/, weights, app hoặc tập test hiện tại."
+  },
+  "summary": {
+    "imagesTested": 7,
+    "imagesTranscribedWithOmrAndMxl": 4,
+    "imagesSkippedLowResAtScale": 3,
+    "totalSystemCrops": 12,
+    "cleanSystemCropsReadyForTrain": 10,
+    "systemCropsNeeding1BoxFix": 2,
+    "totalBoxesExtracted": 185,
+    "totalClassCounts": {
+      "filled_head": 164,
+      "hollow_head": 21,
+      "whole_head": 0
+    }
+  },
+  "items": [
+    {
+      "score_id": "ext-sakura-sakura-melody",
+      "catalog_id": "sakura-sakura-traditional",
+      "source_image": "data/sheet_images/sakura_sakura_melody.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sakura.PNG",
+      "license": "CC BY-SA 2.0 de (Rainer Lewalter)",
+      "image_width": 2724,
+      "image_height": 606,
+      "split_json_collision": false,
+      "recommended_split_if_imported": "train_after_manual_fix (crop s0 sẵn sàng ngay; crop s1 cần bổ sung 1 hộp whole_head)",
+      "tool": "Audiveris",
+      "tool_version": "5.11.0",
+      "in_mvp_scope_notes": "Khóa Sol, đơn âm, không dấu hóa; có nốt móc đơn nối gạch (eighth-note beams), dấu lặng móc đơn và dấu nối ô 14–15 (ngoài một phần phạm vi tối giản không cờ/không lặng).",
+      "omr_status": "transcribed_omr_and_mxl",
+      "omr_file": "data/omr_external/audiveris/sakura_sakura_melody.omr",
+      "mxl_file": "data/omr_external/audiveris/sakura_sakura_melody.mxl",
+      "notes_json": "data/omr_external/notes/sakura_sakura_melody.notes.json",
+      "boxes_extracted": 50,
+      "class_counts": {
+        "filled_head": 39,
+        "hollow_head": 11,
+        "whole_head": 0
+      },
+      "unknown_head_shapes": {},
+      "full_page_yolo_image": "data/omr_external/yolo/full_page/images/sakura_sakura_melody.png",
+      "full_page_yolo_label": "data/omr_external/yolo/full_page/labels/sakura_sakura_melody.txt",
+      "overlay_image": "data/omr_external/overlays/sakura_sakura_melody_overlay.png",
+      "system_crops": [
+        {
+          "system": 0,
+          "image_path": "data/omr_external/yolo/systems/images/sakura_sakura_melody__s0.png",
+          "label_path": "data/omr_external/yolo/systems/labels/sakura_sakura_melody__s0.txt",
+          "crop_box_px": [
+            0,
+            73,
+            2724,
+            264
+          ],
+          "notes_in_crop": 26,
+          "review_status": "verified_overlay_clean"
+        },
+        {
+          "system": 1,
+          "image_path": "data/omr_external/yolo/systems/images/sakura_sakura_melody__s1.png",
+          "label_path": "data/omr_external/yolo/systems/labels/sakura_sakura_melody__s1.txt",
+          "crop_box_px": [
+            0,
+            304,
+            2724,
+            264
+          ],
+          "notes_in_crop": 24,
+          "review_status": "needs_1_manual_box_fix"
+        }
+      ],
+      "review_status": "visually_reviewed_needs_1_manual_box",
+      "overlay_audit": {
+        "expected_noteheads": 51,
+        "detected_boxes": 50,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "class_errors": 0,
+        "clean_systems": [
+          0
+        ],
+        "systems_needing_manual_fix": [
+          1
+        ]
+      },
+      "manual_work_needed": "Hệ 0 (s0, 26/26 hộp) khớp sạch 100%. Hệ 1 (s1, 24/25 hộp) bị sót đúng 1 nốt tròn cuối bài (ô nhịp 15, nốt E4 nối từ 1#50, lớp 2: whole_head, vùng x≈2498 y≈471); cần gán tay bổ sung 1 hộp whole_head này (và rà 1 nốt trong .mxl từ 49 lên 50/51) trước khi nhập s1 vào train.",
+      "mxl_summary": {
+        "measures": 14,
+        "note_count": 49,
+        "parser_warnings": []
+      }
+    },
+    {
+      "score_id": "ext-kojo-no-tsuki-d-minor",
+      "catalog_id": "kojo-no-tsuki-taki",
+      "source_image": "data/sheet_images/kojo_no_tsuki_d_minor.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:R%C3%B4j%C3%B4_no_tsuki.jpg",
+      "license": "CC BY-SA 3.0 (Fraxinus2)",
+      "image_width": 1582,
+      "image_height": 530,
+      "split_json_collision": false,
+      "recommended_split_if_imported": "train",
+      "tool": "Audiveris",
+      "tool_version": "5.11.0",
+      "in_mvp_scope_notes": "Khóa Sol, đơn âm, 4 hệ 16 ô nhịp; có 1 dấu giáng Bb ở bộ hóa, 1 dấu thăng C# (ô 3), dấu chấm dôi, móc đơn và dấu lặng đen.",
+      "omr_status": "transcribed_omr_and_mxl",
+      "omr_file": "data/omr_external/audiveris/kojo_no_tsuki_d_minor.omr",
+      "mxl_file": "data/omr_external/audiveris/kojo_no_tsuki_d_minor.mxl",
+      "notes_json": "data/omr_external/notes/kojo_no_tsuki_d_minor.notes.json",
+      "boxes_extracted": 49,
+      "class_counts": {
+        "filled_head": 42,
+        "hollow_head": 7,
+        "whole_head": 0
+      },
+      "unknown_head_shapes": {},
+      "full_page_yolo_image": "data/omr_external/yolo/full_page/images/kojo_no_tsuki_d_minor.jpg",
+      "full_page_yolo_label": "data/omr_external/yolo/full_page/labels/kojo_no_tsuki_d_minor.txt",
+      "overlay_image": "data/omr_external/overlays/kojo_no_tsuki_d_minor_overlay.png",
+      "system_crops": [
+        {
+          "system": 0,
+          "image_path": "data/omr_external/yolo/systems/images/kojo_no_tsuki_d_minor__s0.png",
+          "label_path": "data/omr_external/yolo/systems/labels/kojo_no_tsuki_d_minor__s0.txt",
+          "crop_box_px": [
+            0,
+            0,
+            1582,
+            147
+          ],
+          "notes_in_crop": 12,
+          "review_status": "verified_overlay_clean"
+        },
+        {
+          "system": 1,
+          "image_path": "data/omr_external/yolo/systems/images/kojo_no_tsuki_d_minor__s1.png",
+          "label_path": "data/omr_external/yolo/systems/labels/kojo_no_tsuki_d_minor__s1.txt",
+          "crop_box_px": [
+            0,
+            96,
+            1582,
+            189
+          ],
+          "notes_in_crop": 12,
+          "review_status": "verified_overlay_clean"
+        },
+        {
+          "system": 2,
+          "image_path": "data/omr_external/yolo/systems/images/kojo_no_tsuki_d_minor__s2.png",
+          "label_path": "data/omr_external/yolo/systems/labels/kojo_no_tsuki_d_minor__s2.txt",
+          "crop_box_px": [
+            0,
+            234,
+            1582,
+            186
+          ],
+          "notes_in_crop": 13,
+          "review_status": "verified_overlay_clean"
+        },
+        {
+          "system": 3,
+          "image_path": "data/omr_external/yolo/systems/images/kojo_no_tsuki_d_minor__s3.png",
+          "label_path": "data/omr_external/yolo/systems/labels/kojo_no_tsuki_d_minor__s3.txt",
+          "crop_box_px": [
+            0,
+            370,
+            1582,
+            160
+          ],
+          "notes_in_crop": 12,
+          "review_status": "verified_overlay_clean"
+        }
+      ],
+      "review_status": "visually_verified_boxes_clean",
+      "overlay_audit": {
+        "expected_noteheads": 49,
+        "detected_boxes": 49,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "class_errors": 0,
+        "clean_systems": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "systems_needing_manual_fix": []
+      },
+      "manual_work_needed": "Hộp đầu nốt (49/49, gồm 42 filled_head và 7 hollow_head) đã khớp sạch với ảnh gốc trên cả 4 hệ. Lưu ý tệp .mxl nháp có 47 nốt (lệch 2 nốt so với 49 hộp) và bài có bộ hóa 1 giáng (Bb), 1 dấu thăng (C#), dấu chấm dôi/lặng; nếu dùng cho nhận diện hộp YOLO có thể nạp vào train, còn nếu dùng đáp án cao độ/trường độ từ .mxl thì cần rà lại 2 nốt lệch.",
+      "mxl_summary": {
+        "measures": 16,
+        "note_count": 47,
+        "parser_warnings": []
+      }
+    },
+    {
+      "score_id": "ext-tokuhon-1910-mushi-no-kowe",
+      "catalog_id": "wc-tokuhon-1910-mushi-no-kowe",
+      "source_image": "data/sheet_images/tokuhon_1910_mushi_no_kowe.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TokuhonShoka1910_24_Mushi_no_Kowe_sheet_music.jpg",
+      "license": "Public Domain (尋常小学読本唱歌, 1910)",
+      "image_width": 2533,
+      "image_height": 1773,
+      "split_json_collision": false,
+      "recommended_split_if_imported": "train",
+      "tool": "Audiveris",
+      "tool_version": "5.11.0",
+      "in_mvp_scope_notes": "Ảnh scan sách Nhật cổ 1910, khóa Sol đơn âm 4 hệ; có 2 dấu thăng (Rê trưởng), nhiều nốt móc đơn có cờ, dấu lặng và lời Nhật dưới khuông.",
+      "omr_status": "transcribed_omr_and_mxl",
+      "omr_file": "data/omr_external/audiveris/tokuhon_1910_mushi_no_kowe.omr",
+      "mxl_file": "data/omr_external/audiveris/tokuhon_1910_mushi_no_kowe.mxl",
+      "notes_json": "data/omr_external/notes/tokuhon_1910_mushi_no_kowe.notes.json",
+      "boxes_extracted": 61,
+      "class_counts": {
+        "filled_head": 61,
+        "hollow_head": 0,
+        "whole_head": 0
+      },
+      "unknown_head_shapes": {},
+      "full_page_yolo_image": "data/omr_external/yolo/full_page/images/tokuhon_1910_mushi_no_kowe.jpg",
+      "full_page_yolo_label": "data/omr_external/yolo/full_page/labels/tokuhon_1910_mushi_no_kowe.txt",
+      "overlay_image": "data/omr_external/overlays/tokuhon_1910_mushi_no_kowe_overlay.png",
+      "system_crops": [
+        {
+          "system": 0,
+          "image_path": "data/omr_external/yolo/systems/images/tokuhon_1910_mushi_no_kowe__s0.png",
+          "label_path": "data/omr_external/yolo/systems/labels/tokuhon_1910_mushi_no_kowe__s0.txt",
+          "crop_box_px": [
+            390,
+            376,
+            1915,
+            228
+          ],
+          "notes_in_crop": 16,
+          "review_status": "verified_overlay_clean"
+        },
+        {
+          "system": 1,
+          "image_path": "data/omr_external/yolo/systems/images/tokuhon_1910_mushi_no_kowe__s1.png",
+          "label_path": "data/omr_external/yolo/systems/labels/tokuhon_1910_mushi_no_kowe__s1.txt",
+          "crop_box_px": [
+            386,
+            670,
+            1916,
+            228
+          ],
+          "notes_in_crop": 15,
+          "review_status": "verified_overlay_clean"
+        },
+        {
+          "system": 2,
+          "image_path": "data/omr_external/yolo/systems/images/tokuhon_1910_mushi_no_kowe__s2.png",
+          "label_path": "data/omr_external/yolo/systems/labels/tokuhon_1910_mushi_no_kowe__s2.txt",
+          "crop_box_px": [
+            379,
+            973,
+            1911,
+            225
+          ],
+          "notes_in_crop": 14,
+          "review_status": "verified_overlay_clean"
+        },
+        {
+          "system": 3,
+          "image_path": "data/omr_external/yolo/systems/images/tokuhon_1910_mushi_no_kowe__s3.png",
+          "label_path": "data/omr_external/yolo/systems/labels/tokuhon_1910_mushi_no_kowe__s3.txt",
+          "crop_box_px": [
+            375,
+            1260,
+            1910,
+            231
+          ],
+          "notes_in_crop": 16,
+          "review_status": "verified_overlay_clean"
+        }
+      ],
+      "review_status": "visually_verified_boxes_clean",
+      "overlay_audit": {
+        "expected_noteheads": 61,
+        "detected_boxes": 61,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "class_errors": 0,
+        "clean_systems": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "systems_needing_manual_fix": []
+      },
+      "manual_work_needed": "Hộp đầu nốt (61/61 filled_head) và số nốt trong .mxl (61 nốt, 0 cảnh báo) khớp 100% trên ảnh scan sách Nhật 1910 (cả 4 hệ). Bài có bộ hóa 2 thăng, móc đơn có cờ và lời Nhật dưới khuông — rất tốt để bổ sung miền ảnh scan thật vào train detector đầu nốt.",
+      "mxl_summary": {
+        "measures": 20,
+        "note_count": 61,
+        "parser_warnings": []
+      }
+    },
+    {
+      "score_id": "ext-tokuhon-1910-ware-wa-uminoko-p1",
+      "catalog_id": "wc-tokuhon-1910-ware-wa-uminoko-p1",
+      "source_image": "data/sheet_images/tokuhon_1910_ware_wa_uminoko_p1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TokuhonShoka1910_64_Ware_wa_Uminoko_sheet_1.jpg",
+      "license": "Public Domain (尋常小学読本唱歌, 1910)",
+      "image_width": 2549,
+      "image_height": 1771,
+      "split_json_collision": false,
+      "recommended_split_if_imported": "train_after_manual_fix (crop s0 sẵn sàng ngay; crop s1 cần bổ sung 1 hộp filled_head)",
+      "tool": "Audiveris",
+      "tool_version": "5.11.0",
+      "in_mvp_scope_notes": "Ảnh scan sách Nhật cổ 1910, khóa Sol đơn âm 4 hệ; có dấu giáng, nốt móc đơn, dấu lặng và lời Nhật.",
+      "omr_status": "transcribed_omr_and_mxl",
+      "omr_file": "data/omr_external/audiveris/tokuhon_1910_ware_wa_uminoko_p1.omr",
+      "mxl_file": "data/omr_external/audiveris/tokuhon_1910_ware_wa_uminoko_p1.mxl",
+      "notes_json": "data/omr_external/notes/tokuhon_1910_ware_wa_uminoko_p1.notes.json",
+      "boxes_extracted": 25,
+      "class_counts": {
+        "filled_head": 22,
+        "hollow_head": 3,
+        "whole_head": 0
+      },
+      "unknown_head_shapes": {},
+      "full_page_yolo_image": "data/omr_external/yolo/full_page/images/tokuhon_1910_ware_wa_uminoko_p1.jpg",
+      "full_page_yolo_label": "data/omr_external/yolo/full_page/labels/tokuhon_1910_ware_wa_uminoko_p1.txt",
+      "overlay_image": "data/omr_external/overlays/tokuhon_1910_ware_wa_uminoko_p1_overlay.png",
+      "system_crops": [
+        {
+          "system": 0,
+          "image_path": "data/omr_external/yolo/systems/images/tokuhon_1910_ware_wa_uminoko_p1__s0.png",
+          "label_path": "data/omr_external/yolo/systems/labels/tokuhon_1910_ware_wa_uminoko_p1__s0.txt",
+          "crop_box_px": [
+            376,
+            358,
+            1931,
+            225
+          ],
+          "notes_in_crop": 13,
+          "review_status": "verified_overlay_clean"
+        },
+        {
+          "system": 1,
+          "image_path": "data/omr_external/yolo/systems/images/tokuhon_1910_ware_wa_uminoko_p1__s1.png",
+          "label_path": "data/omr_external/yolo/systems/labels/tokuhon_1910_ware_wa_uminoko_p1__s1.txt",
+          "crop_box_px": [
+            373,
+            937,
+            1930,
+            232
+          ],
+          "notes_in_crop": 12,
+          "review_status": "needs_1_manual_box_fix"
+        }
+      ],
+      "review_status": "visually_reviewed_needs_1_manual_box",
+      "overlay_audit": {
+        "expected_noteheads": 26,
+        "detected_boxes": 25,
+        "false_positives": 0,
+        "false_negatives": 1,
+        "class_errors": 0,
+        "clean_systems": [
+          0
+        ],
+        "systems_needing_manual_fix": [
+          1
+        ]
+      },
+      "manual_work_needed": "Hệ 0 (s0, 13/13 hộp) khớp sạch 100%. Hệ 1 (s1, 12/13 hộp) bị sót 1 nốt đen (lớp 0: filled_head, nốt đầu ô nhịp 6 nằm giữa hộp 0#17 và 0#18, trên chữ イ); đồng thời Audiveris báo dư 1/4 nhịp ở ô 2 trong .mxl. Cần gán tay 1 hộp bị sót ở s1 trước khi nhập vào train.",
+      "mxl_summary": {
+        "measures": 9,
+        "note_count": 24,
+        "parser_warnings": []
+      }
+    },
+    {
+      "score_id": "ext-sakura-sakura-song",
+      "catalog_id": "sakura-sakura-traditional",
+      "source_image": "data/sheet_images/sakura_sakura_song.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sakura.song.png",
+      "license": "CC BY 2.5 (Sakurambo)",
+      "image_width": 727,
+      "image_height": 612,
+      "split_json_collision": false,
+      "recommended_split_if_imported": "train_candidate_only_after_manual_qa",
+      "tool": "Audiveris",
+      "tool_version": "5.11.0",
+      "in_mvp_scope_notes": "Khóa Sol đơn âm không dấu hóa, nhưng độ phân giải khoảng cách dòng kẻ nhỏ (< ngưỡng SCALE tối thiểu của Audiveris 5.11.0).",
+      "omr_status": "skipped_low_resolution_at_scale",
+      "omr_file": "",
+      "mxl_file": "",
+      "notes_json": "",
+      "boxes_extracted": 0,
+      "class_counts": {
+        "filled_head": 0,
+        "hollow_head": 0,
+        "whole_head": 0
+      },
+      "full_page_yolo_label": "",
+      "overlay_image": "",
+      "system_crops": [],
+      "review_status": "manual_annotation_required",
+      "manual_work_needed": "Audiveris bỏ qua ảnh tại bước SCALE (Sheet ignored — độ phân giải/khoảng cách dòng kẻ thấp hơn ngưỡng tối thiểu của Audiveris 5.11.0). Cần gán hộp đầu nốt và trường độ/cao độ thủ công (hoặc dùng bản ảnh độ phân giải cao hơn)."
+    },
+    {
+      "score_id": "ext-edo-lullaby-japan",
+      "catalog_id": "edo-lullaby-traditional",
+      "source_image": "data/sheet_images/edo_lullaby_japan.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sheet_music_of_Edo_lullaby_Japan.png",
+      "license": "CC BY 3.0 (User:Akaniji)",
+      "image_width": 849,
+      "image_height": 377,
+      "split_json_collision": false,
+      "recommended_split_if_imported": "train_candidate_only_after_manual_qa",
+      "tool": "Audiveris",
+      "tool_version": "5.11.0",
+      "in_mvp_scope_notes": "Khóa Sol đơn âm không dấu hóa, nhưng khoảng cách dòng kẻ nhỏ (< ngưỡng SCALE tối thiểu của Audiveris 5.11.0).",
+      "omr_status": "skipped_low_resolution_at_scale",
+      "omr_file": "",
+      "mxl_file": "",
+      "notes_json": "",
+      "boxes_extracted": 0,
+      "class_counts": {
+        "filled_head": 0,
+        "hollow_head": 0,
+        "whole_head": 0
+      },
+      "full_page_yolo_label": "",
+      "overlay_image": "",
+      "system_crops": [],
+      "review_status": "manual_annotation_required",
+      "manual_work_needed": "Audiveris bỏ qua ảnh tại bước SCALE (Sheet ignored — độ phân giải/khoảng cách dòng kẻ thấp hơn ngưỡng tối thiểu của Audiveris 5.11.0). Cần gán hộp đầu nốt và trường độ/cao độ thủ công (hoặc dùng bản ảnh độ phân giải cao hơn)."
+    },
+    {
+      "score_id": "ext-hanaichimonme-score",
+      "catalog_id": "wc-hanaichimonme-score",
+      "source_image": "data/sheet_images/hanaichimonme_score.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hanaichimonme_score.png",
+      "license": "Public Domain",
+      "image_width": 652,
+      "image_height": 740,
+      "split_json_collision": false,
+      "recommended_split_if_imported": "train_candidate_only_after_manual_qa",
+      "tool": "Audiveris",
+      "tool_version": "5.11.0",
+      "in_mvp_scope_notes": "Ảnh scan trang sách nhỏ 652×740, khoảng cách dòng kẻ quá mảnh (< ngưỡng SCALE tối thiểu của Audiveris 5.11.0).",
+      "omr_status": "skipped_low_resolution_at_scale",
+      "omr_file": "",
+      "mxl_file": "",
+      "notes_json": "",
+      "boxes_extracted": 0,
+      "class_counts": {
+        "filled_head": 0,
+        "hollow_head": 0,
+        "whole_head": 0
+      },
+      "full_page_yolo_label": "",
+      "overlay_image": "",
+      "system_crops": [],
+      "review_status": "manual_annotation_required",
+      "manual_work_needed": "Audiveris bỏ qua ảnh tại bước SCALE (Sheet ignored — độ phân giải/khoảng cách dòng kẻ thấp hơn ngưỡng tối thiểu của Audiveris 5.11.0). Cần gán hộp đầu nốt và trường độ/cao độ thủ công (hoặc dùng bản ảnh độ phân giải cao hơn)."
+    }
+  ]
+}

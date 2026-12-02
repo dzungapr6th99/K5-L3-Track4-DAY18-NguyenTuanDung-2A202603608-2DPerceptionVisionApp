@@ -1,0 +1,9 @@
+# Dataset YOLO: crop theo hệ khuông. Đường dẫn tương đối theo thư mục này.
+path: D:/AI-20k/K5-L3-Track4-DAY18-NguyenTuanDung-2A202603608-2DPerceptionVisionApp/data/omr/dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: filled_head
+  1: hollow_head
+  2: whole_head

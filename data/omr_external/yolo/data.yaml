@@ -1,0 +1,8 @@
+# Nhãn nháp OMR từ Audiveris 5.11.0 (tách riêng khỏi data/omr/ đang train)
+path: .
+train: systems/images
+val: systems/images
+names:
+  0: filled_head
+  1: hollow_head
+  2: whole_head

@@ -1,0 +1,227 @@
+{
+  "weights": "models/final.pt",
+  "split": "test",
+  "conf": 0.25,
+  "tol": 0.8,
+  "imgsz": 960,
+  "detector": {
+    "mAP50": 1.0,
+    "mAP50-95": 0.9717068853503524,
+    "precision": 0.9981416213386982,
+    "recall": 1.0,
+    "per_class_AP50": {
+      "filled_head": 1.0,
+      "hollow_head": 1.0,
+      "whole_head": 1.0
+    },
+    "images": 52
+  },
+  "pipeline": {
+    "tp": 276,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "measure_accuracy_on_matched": 1.0,
+    "error_kinds": {},
+    "pages": 24,
+    "gt_notes": 276,
+    "sources": 4,
+    "per_page": [
+      {
+        "image_id": "ex-01__v0__clean",
+        "variant": "clean",
+        "gt": 15,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-01__v0__hard0",
+        "variant": "hard0",
+        "gt": 15,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-01__v1__clean",
+        "variant": "clean",
+        "gt": 15,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-01__v1__hard0",
+        "variant": "hard0",
+        "gt": 15,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-01__v2__clean",
+        "variant": "clean",
+        "gt": 15,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-01__v2__hard0",
+        "variant": "hard0",
+        "gt": 15,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-06__v0__clean",
+        "variant": "clean",
+        "gt": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-06__v0__hard0",
+        "variant": "hard0",
+        "gt": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-06__v1__clean",
+        "variant": "clean",
+        "gt": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-06__v1__hard0",
+        "variant": "hard0",
+        "gt": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-06__v2__clean",
+        "variant": "clean",
+        "gt": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-06__v2__hard0",
+        "variant": "hard0",
+        "gt": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-17__v0__clean",
+        "variant": "clean",
+        "gt": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-17__v0__hard0",
+        "variant": "hard0",
+        "gt": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-17__v1__clean",
+        "variant": "clean",
+        "gt": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-17__v1__hard0",
+        "variant": "hard0",
+        "gt": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-17__v2__clean",
+        "variant": "clean",
+        "gt": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "ex-17__v2__hard0",
+        "variant": "hard0",
+        "gt": 14,
+        "tp": 14,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "furusato-bars__v0__clean",
+        "variant": "clean",
+        "gt": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "furusato-bars__v0__hard0",
+        "variant": "hard0",
+        "gt": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "furusato-bars__v1__clean",
+        "variant": "clean",
+        "gt": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "furusato-bars__v1__hard0",
+        "variant": "hard0",
+        "gt": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "furusato-bars__v2__clean",
+        "variant": "clean",
+        "gt": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "image_id": "furusato-bars__v2__hard0",
+        "variant": "hard0",
+        "gt": 9,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      }
+    ],
+    "errors": []
+  }
+}
